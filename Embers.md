@@ -11,5 +11,6 @@ examples:
 
 ## Remove
 `mods.unitweak.embers.stamperRemove(String output)`
+
 examples:
 >mods.unitweak.embers.stamperRemove("ingot");
