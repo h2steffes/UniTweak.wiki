@@ -13,3 +13,12 @@ for example:
 > mods.unitweak.ie.removePressByKind("plate");
 
 will remove all Metal Press recipes that output plates
+# Crusher
+## Removing
+`mods.unitweak.ie.removeCrusherByBothKind(String outputKind, String inputKind)`
+for example
+>mods.unitweak.ie.removeCrusherByBothKind("dust", "ore");
+## Adding
+`mods.unitweak.ie.crusherTemplate(String outputKind, String inputKind, int energy, int outCount, int inputSize, @Optional IItemStack secondaryOutput, @Optional double secondaryChance)`
+for example
+> mods.unitweak.ie.crusherTemplate("rockyChunk", "ore", 1024, 1, 1, <minecraft:gravel>, 0.15);
