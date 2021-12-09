@@ -16,9 +16,9 @@ examples:
 >mods.unitweak.embers.stamper.remove("ingot");
 
 # Melter
-##Add
+## Add
 `mods.unitweak.embers.melter.add(int liquidAmount, String input)`
 
 examples:
 >mods.unitweak.embers.melter.add(1000, "ingot");
-##Remove
+## Remove
