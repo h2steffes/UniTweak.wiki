@@ -22,7 +22,7 @@ examples:
 examples:
 >mods.unitweak.embers.melter.add(1000, "ingot");
 ## Remove
-`mods.unitweak.embers.melter.addSecondOutput(ILiquidStack bonus, IItemStack input)`
+`mods.unitweak.embers.melter.remove(String input)`
 
 examples:
 >mods.unitweak.embers.melter.remove("plate");
