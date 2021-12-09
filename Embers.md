@@ -1,16 +1,16 @@
 # Stamper
 ## Add
-`mods.unitweak.embers.stamperAdd(String output,@NotNull IIngredient stamp, int liquidAmount, @Optional(valueLong = 1) int outputSize, @Optional IIngredient input)`
+`mods.unitweak.embers.stamper.add(String output,@NotNull IIngredient stamp, int liquidAmount, @Optional(valueLong = 1) int outputSize, @Optional IIngredient input)`
 
 examples:
-> mods.unitweak.embers.stamperAdd("block", \<minecraft:stick\>, 144);
+> mods.unitweak.embers.stamper.add("block", \<minecraft:stick\>, 144);
 
-> mods.unitweak.embers.stamperAdd("ingot", \<minecraft:stick\>, 144, 5);
+> mods.unitweak.embers.stamper.add("ingot", \<minecraft:stick\>, 144, 5);
 
-> mods.unitweak.embers.stamperAdd("plate", \<minecraft:stick\>, 144, 1, \<minecraft:stick\>);
+> mods.unitweak.embers.stamper.add("plate", \<minecraft:stick\>, 144, 1, \<minecraft:stick\>);
 
 ## Remove
-`mods.unitweak.embers.stamperRemove(String output)`
+`mods.unitweak.embers.stamper.remove(String output)`
 
 examples:
->mods.unitweak.embers.stamperRemove("ingot");
+>mods.unitweak.embers.stamper.remove("ingot");
