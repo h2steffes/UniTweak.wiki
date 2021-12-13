@@ -15,10 +15,14 @@ for example:
 will remove all Metal Press recipes that output plates
 # Crusher
 ## Removing
-`mods.unitweak.IE.crusher.remove(String outputKind, String inputKind)`
+`removeForInput(String inputKind)`
+
+`removeForOutput(String outputKind)`
 
 for example:
->mods.unitweak.IE.crusher.remove("dust", "ore");
+>mods.unitweak.IE.crusher.removeForOutput("dust");
+
+>mods.unitweak.IE.crusher.removeForInput("ore");
 ## Adding
 `mods.unitweak.ie.crusher.add(String outputKind, String inputKind, int energy, int outCount, int inputSize, @Optional IItemStack secondaryOutput, @Optional double secondaryChance)`
 
