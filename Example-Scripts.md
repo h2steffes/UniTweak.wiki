@@ -8,14 +8,23 @@ mods.unitweak.embers.stamper.remove("ingot");
 mods.unitweak.embers.stamper.add("block", <minecraft:stick>, 144);
 mods.unitweak.embers.stamper.add("plate", <minecraft:stick>, 144, 1, <minecraft:stick>);
 
-mods.unitweak.IE.crusher.remove("dust", "ore");
+mods.unitweak.IE.crusher.removeForOutput("dust");
+mods.unitweak.IE.crusher.removeForInput("ore");
 
 mods.unitweak.IE.crusher.add("dust", "plate", 1024);
 mods.unitweak.IE.crusher.add("plate", "ingot", 1024, 2, 2, <minecraft:gravel>, 0.1);
 
 mods.unitweak.embers.melter.add(1000, "ingot");
-mods.unitweak.embers.melter.addSecondOutput(<liquid:gold>*10, <minecraft:iron_ingot>);
 mods.unitweak.embers.melter.remove("plate");
+
+mods.unitweak.embers.hearthCoil.add("dust", 10, "plate");
+
+mods.unitweak.embers.geologicSeparator.add(<liquid:gold>*10, <embers:ingot_copper>);
+
+mods.unitweak.IE.arcFurnace.remove("ingot");
+mods.unitweak.IE.arcFurnace.add("dust", "plate", <minecraft:stick>, 10, 10);
+
+mods.unitweak.IE.refinery.biodieselIngredients([<liquid:alchemical_redstone>*20,<liquid:aluminum>*5],[<liquid:water>*50,<liquid:bronze>*10]);
 ```
 A useful example that changes the IE Crusher to output Magneticraft's rocky chunks instead of dusts for relevant ores.
 ```
