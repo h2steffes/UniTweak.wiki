@@ -29,6 +29,7 @@ examples:
 
 # Geologic Separator
 ## Add
+This method doesn't actually use UniDict but I thought it might be useful to include anyways. It adds a bonus output for melting recipe when you use the Geologic Seperator. Previously you had to create a new melting recipe to do this.
 `mods.unitweak.embers.geologicSeparator.add(ILiquidStack bonus, IItemStack input)`
 
 examples:
