@@ -30,7 +30,7 @@ for example:
 
 ## Remove
 
-#Refinery
+# Refinery
 ## biodieselIngredients
 This method doesn't actually use UniDict but I thought it might be useful to include anyways. It creates refinery recipes that output biodiesel for all combinations of the given ethanol and plant oil arrays. You don't need to specify IE's own ethanol and plant oil, they will be automatically be included in the combinations.
 `mods.unitweak.IE.refinery.biodieselIngredients(ILiquidStack[] plantOils, ILiquidStack[] ethanols)`
