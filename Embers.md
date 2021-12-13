@@ -26,3 +26,17 @@ examples:
 
 examples:
 >mods.unitweak.embers.melter.remove("plate");
+
+# Geologic Separator
+## Add
+`mods.unitweak.embers.geologicSeparator.add(ILiquidStack bonus, IItemStack input)`
+
+examples:
+>mods.unitweak.embers.geologicSeparator.add(<liquid:gold>*10, <embers:ingot_copper>);
+
+# Hearth Coil
+## Add
+`mods.unitweak.embers.hearthCoil.add(String outputKind, int outCount, String inputKind)`
+
+examples:
+>mods.unitweak.embers.hearthCoil.add("dust", 10, "plate");
