@@ -27,8 +27,15 @@ for example:
 
 # Arc Furnace
 ## Add
+`mods.unitweak.IE.arcFurnace.add(String outputKind, String inputKind, IItemStack slag, int time, int energyPerTick, @Optional(valueLong = 1) int outCount, @Optional(valueLong = 1) int inputSize, @Optional IIngredient[] additives, @Optional String specialRecipeType)`
 
+example:
+>mods.unitweak.IE.arcFurnace.add("dust", "plate", <minecraft:stick>, 10, 10);
 ## Remove
+Really make sure you know what you're doing with this one. I honestly don't know what it would be good for but I included it anyways. If you tell it to remove ingot recipes it will remove **all** the arc furnace's default recipes.
+`mods.unitweak.IE.arcFurnace.remove(String outputKind)`
+example:
+>mods.unitweak.IE.arcFurnace.remove("ingot");
 
 # Refinery
 ## biodieselIngredients
