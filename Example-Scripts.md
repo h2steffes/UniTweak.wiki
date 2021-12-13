@@ -28,6 +28,6 @@ mods.unitweak.IE.refinery.biodieselIngredients([<liquid:alchemical_redstone>*20,
 ```
 A useful example that changes the IE Crusher to output Magneticraft's rocky chunks instead of dusts for relevant ores.
 ```
-mods.unitweak.ie.crusher.rempve("dust", "ore");
+mods.unitweak.IE.crusher.removeForInput("ore");
 mods.unitweak.ie.crusher.add("rockyChunk", "ore", 1024, 1, 1, <minecraft:gravel>, 0.15);
 ```
